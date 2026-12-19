@@ -7,6 +7,7 @@
 **Artificial Intelligence & Data Engineering Student @ Atatürk University**  
 *Developer at [AYZEK (ataayzek.com)](https://ataayzek.com)*
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Seyit%20Ali%20Arslan-1A47B8?style=for-the-badge)](https://sytali0.github.io)
 [![Website](https://img.shields.io/badge/AYZEK-ataayzek.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ataayzek.com)
 [![GitHub](https://img.shields.io/badge/GitHub-@sytali0-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sytali0)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Seyit%20Ali%20Arslan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sytali/)
@@ -80,6 +81,10 @@ I design and build end-to-end **AI systems**, **real-time computer vision pipeli
 
 </div>
 
+## Contact & Links
+
+[Personal Portfolio](https://sytali0.github.io) · [LinkedIn](https://www.linkedin.com/in/sytali/) · [Email](mailto:arslanseyitali29@gmail.com)
+
 ---
 
 ## 🇹🇷 Türkçe
@@ -106,3 +111,7 @@ Uçtan uca **yapay zeka sistemleri**, **gerçek zamanlı bilgisayarlı görü uy
 - [**Breast-Cancer-Wisconsin-Diagnostic-**](https://github.com/sytali0/Breast-Cancer-Wisconsin-Diagnostic-) — NumPy ile sıfırdan yazılmış yapay sinir ağı ve geri yayılım (`~%96.5` test doğruluğu)
 - [**turkcell_code_night**](https://github.com/sytali0/turkcell_code_night) — **EduCell** çevrimiçi öğrenme ve sunucu taraflı sınav motoru (Turkcell CodeNight 2026)
 - [**siber-kapsul-bot**](https://github.com/sytali0/siber-kapsul-bot) & [**atauni-iskur-bildirim**](https://github.com/sytali0/atauni-iskur-bildirim) — GitHub Actions & Gemini AI tabanlı 7/24 otomasyon botları
+
+### İletişim ve Bağlantılar
+
+[Kişisel Portföy](https://sytali0.github.io) · [LinkedIn](https://www.linkedin.com/in/sytali/) · [E-posta](mailto:arslanseyitali29@gmail.com)
