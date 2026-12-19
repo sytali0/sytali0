@@ -9,7 +9,7 @@
 
 [![Website](https://img.shields.io/badge/AYZEK-ataayzek.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ataayzek.com)
 [![GitHub](https://img.shields.io/badge/GitHub-@sytali0-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sytali0)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Seyit%20Ali%20Arslan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seyit-ali-arslan-332168252/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Seyit%20Ali%20Arslan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sytali/)
 
 > 🇬🇧 **English** | [🇹🇷 Türkçe](#-türkçe)
 
